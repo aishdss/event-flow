@@ -104,10 +104,20 @@ export default function OrganizerDashboard() {
             and <b>3 judges</b> who haven't completed their evaluations.
           </p>
 
-          <button className="dashboard-button">
-            <Sparkles size={13} />
-            View AI Recommendations
-          </button>
+          <button
+  className="dashboard-button"
+  onClick={() =>
+    alert(
+      "Gemini Recommendations:\n\n" +
+      "1. Remind 7 teams to submit before the deadline.\n" +
+      "2. Notify 3 pending judges to complete evaluations.\n" +
+      "3. Prioritize teams with incomplete submissions.\n" +
+      "4. Send a final judging reminder 15 minutes before the deadline."
+    )
+  }
+>
+  View AI Recommendations
+</button>
 
         </div>
 

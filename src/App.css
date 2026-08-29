@@ -3398,3 +3398,318 @@ button {
   color: #999fa7;
   font-weight: 500;
 }
+ /* ===== EVENTFLOW COLOR UPGRADE ===== */
+
+:root {
+  --primary: #6c5ce7;
+  --primary-light: #f0edff;
+  --blue: #0984e3;
+  --blue-light: #e8f4ff;
+  --green: #00b894;
+  --green-light: #e8faf5;
+  --orange: #fdcb6e;
+  --orange-light: #fff7df;
+  --pink: #e84393;
+  --pink-light: #fff0f7;
+  --red: #d63031;
+  --red-light: #fff0f0;
+}
+
+/* Main background */
+
+.app-shell {
+  background: #f6f7fb;
+}
+
+/* Sidebar */
+
+.sidebar {
+  background: linear-gradient(180deg, #17152b 0%, #211d3b 100%);
+  color: white;
+}
+
+.brand-name {
+  color: white;
+}
+
+.brand-subtitle {
+  color: #aaa4cf;
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #6c5ce7, #a66cff);
+  color: white;
+  box-shadow: 0 5px 18px rgba(108, 92, 231, .35);
+}
+
+.event-selector {
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.1);
+}
+
+.event-avatar {
+  background: linear-gradient(135deg, #0984e3, #6c5ce7);
+  color: white;
+}
+
+.event-info strong {
+  color: white;
+}
+
+.event-info span {
+  color: #aaa4cf;
+}
+
+.nav-heading {
+  color: #817aa8;
+}
+
+.nav-item {
+  color: #b9b5d0;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,.07);
+  color: white;
+}
+
+.nav-item.active {
+  background: linear-gradient(
+    90deg,
+    rgba(108,92,231,.9),
+    rgba(108,92,231,.55)
+  );
+  color: white;
+  box-shadow: 0 5px 15px rgba(108,92,231,.25);
+}
+
+.current-role {
+  background: rgba(255,255,255,.07);
+  border-color: rgba(255,255,255,.1);
+}
+
+.role-small-label {
+  color: #817aa8;
+}
+
+.role-display strong {
+  color: white;
+}
+
+.role-display span {
+  color: #aaa4cf;
+}
+
+.role-avatar {
+  background: #6c5ce7;
+  color: white;
+}
+
+.ai-mini-card {
+  background: linear-gradient(
+    135deg,
+    rgba(108,92,231,.22),
+    rgba(9,132,227,.15)
+  );
+  border-color: rgba(108,92,231,.3);
+}
+
+.ai-mini-icon {
+  background: #6c5ce7;
+  color: white;
+}
+
+/* Main top area */
+
+.main-content {
+  background: #f6f7fb;
+}
+
+.topbar {
+  background: rgba(255,255,255,.92);
+  border-bottom-color: #e7e8f0;
+}
+
+/* Headings */
+
+.eyebrow {
+  color: var(--primary);
+}
+
+/* Live badges */
+
+.live-status {
+  background: var(--green-light);
+  color: #008f72;
+  border-color: #b9eee0;
+}
+
+/* Cards */
+
+.panel,
+.stat-card {
+  background: white;
+  border: 1px solid #e8e8f1;
+  box-shadow: 0 4px 18px rgba(36, 31, 67, .05);
+}
+
+.panel:hover,
+.stat-card:hover {
+  box-shadow: 0 8px 24px rgba(36, 31, 67, .09);
+}
+
+/* Stat cards */
+
+.stat-card:nth-child(1) {
+  border-top: 3px solid var(--primary);
+}
+
+.stat-card:nth-child(2) {
+  border-top: 3px solid var(--green);
+}
+
+.stat-card:nth-child(3) {
+  border-top: 3px solid var(--blue);
+}
+
+.stat-card:nth-child(4) {
+  border-top: 3px solid var(--orange);
+}
+
+/* Numbers */
+
+.stat-value {
+  color: #24213d;
+}
+
+/* Buttons */
+
+.dashboard-button {
+  background: linear-gradient(135deg, #6c5ce7, #7c6cf0);
+  color: white;
+  border: none;
+  box-shadow: 0 5px 14px rgba(108,92,231,.2);
+}
+
+.dashboard-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 18px rgba(108,92,231,.3);
+}
+
+/* Progress */
+
+.progress-bar {
+  background: #eeeef6;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #6c5ce7, #0984e3);
+}
+
+/* AI cards */
+
+.ai-match-header svg,
+.ai-mini-icon svg {
+  color: white;
+}
+
+.gemini-match-result {
+  background: linear-gradient(
+    135deg,
+    #f4f1ff,
+    #eef7ff
+  );
+  border-color: #dcd6ff;
+}
+
+.match-score {
+  background: linear-gradient(135deg, #6c5ce7, #0984e3);
+  color: white;
+}
+
+/* Attention items */
+
+.attention-item {
+  border-color: #eeeef3;
+}
+
+.attention-item:hover {
+  background: #f8f7ff;
+}
+
+/* Winner */
+
+.winner-row {
+  background: linear-gradient(
+    90deg,
+    #fff9e8,
+    #ffffff
+  );
+  border-left: 4px solid #fdcb6e;
+}
+
+/* Leaderboard score */
+
+.team-score {
+  color: var(--primary);
+}
+
+/* Success */
+
+.evaluation-success,
+.checkin-success,
+.submission-success {
+  background: linear-gradient(
+    135deg,
+    #eafaf5,
+    #f3fffb
+  );
+  border-color: #bdeee0;
+}
+
+/* Registration */
+
+.registration-form input:focus,
+.match-input:focus,
+.submission-card input:focus,
+.submission-card textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(108,92,231,.1);
+}
+
+/* QR scanner */
+
+.qr-scanner {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+/* Role switcher */
+
+.role-switcher {
+  background: white;
+  border-bottom-color: #e8e8f1;
+}
+
+.role-switcher select {
+  border-color: #dcdbea;
+  color: #403b63;
+  background: white;
+}
+
+.role-switcher select:focus {
+  outline: 2px solid rgba(108,92,231,.2);
+}
+
+/* Links / interactive text */
+
+button {
+  transition: all .2s ease;
+}
+
+/* Make section headers pop */
+
+.panel-header h3 {
+  color: #292541;
+}
